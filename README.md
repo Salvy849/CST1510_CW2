@@ -89,8 +89,7 @@ The tests need no internet connection and no API key. They cover registration an
 2. Open the **Data** page to search, sort and filter the earthquakes.
 3. Open the **Dashboard** page to see metrics and charts for any column.
 4. Open the **Manage** page to add, edit or delete records.
-5. Open the **Ask AI** page to ask questions about the data, such as "Which magnitude type has the highest average?".
-
+5. Open the **Ask AI** page to ask questions about the data, such as "How many rows are there?" or "Which magnitude type has the most rows?".
 <!-- Add more screenshots here if required:
 <img src="docs/screenshot-login.png" alt="Login page" width="400"> <img src="docs/screenshot-chat.png" alt="Ask AI page" width="400">
 -->
@@ -134,7 +133,7 @@ CST1510_CW2/
 
 ## Author
 
-Mugabo Gloire Salvy· M01119638 · [GitHub](https://github.com/Salvy849)
+Mugabo Gloire Salvy · M01119638 · [GitHub](https://github.com/Salvy849)
 Built for **CST1510**, Middlesex University.
 
 ## Acknowledgements
